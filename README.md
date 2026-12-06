@@ -52,13 +52,13 @@ Remote from China
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 October 2026 - To: 31 October 2026
+From: 28 November 2026 - To: 05 December 2026
 
-Markdown     2 hrs 45 mins         ███████▒░░░░░░░░░░░░░░░░░   29.03 %
-TOML         2 hrs 1 min           █████▒░░░░░░░░░░░░░░░░░░░   21.23 %
-Docker       1 hr 8 mins           ███░░░░░░░░░░░░░░░░░░░░░░   11.97 %
-Bash         55 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.72 %
-Other        47 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 %
+TypeScript   15 mins               ███████████░░░░░░░░░░░░░░   43.44 %
+JSON         11 mins               ████████░░░░░░░░░░░░░░░░░   31.61 %
+Other        4 mins                ███▒░░░░░░░░░░░░░░░░░░░░░   13.07 %
+YAML         4 mins                ███░░░░░░░░░░░░░░░░░░░░░░   11.45 %
+Git Config   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 %
 ```
 
 <!--END_SECTION:waka-->
