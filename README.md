@@ -52,13 +52,13 @@ Remote from China
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 07 December 2026
+From: 01 December 2026 - To: 08 December 2026
 
-JSON         31 mins               ███████████░░░░░░░░░░░░░░   44.10 %
-TypeScript   18 mins               ██████▒░░░░░░░░░░░░░░░░░░   25.79 %
-Other        16 mins               ██████░░░░░░░░░░░░░░░░░░░   23.94 %
-YAML         4 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.95 %
-Git Config   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 %
+JSON         35 mins               ███████████▓░░░░░░░░░░░░░   46.82 %
+TypeScript   18 mins               ██████░░░░░░░░░░░░░░░░░░░   24.36 %
+Other        16 mins               █████▓░░░░░░░░░░░░░░░░░░░   22.62 %
+YAML         4 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.62 %
+Git Config   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 %
 ```
 
 <!--END_SECTION:waka-->
